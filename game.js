@@ -2,8 +2,8 @@
 // draw() is defined in render.js; input listeners are set up in input.js
 
 var COLS = 20;
-var ROWS = 20;
-var FPS  = 9;
+var ROWS = 10;
+var FPS  = 6;
 var CELL; // pixels per cell, computed in resize()
 
 // ── State ─────────────────────────────────────────────────────────────────
