@@ -20,14 +20,16 @@
   <main>
     <form action="" method="get" accept-charset="utf-8" autocomplete="on">
 
-  <p>
+  <fieldset>
+    <legend><span>Dados pessoais</span></legend>
+    <p>
     <label for="nome" class="formLabels">Nome do Usuário</label>
-    <input type="text" minlength="2" maxlength="16" name="NameNome" class="FormInp" autocomplete="username" id="nome" class="FormInp" autofocus required>
+    <input type="text" placeholder="ex: Hélio" minlength="2" maxlength="16" name="NameNome" class="FormInp" autocomplete="username" id="nome" class="FormInp" autofocus required>
   </p>
   
   <p>
     <label for="apelido" class="formLabels">Apelido</label>
-    <input type="text" minlength="2" maxlength="" name="NameApelido" id="apelido" class="FormInp" value="" autocomplete="family-name" />
+    <input type="text" minlength="2" maxlength="" name="NameApelido" id="apelido" class="FormInp" value="" placeholder="ex: Filipe Macou" autocomplete="family-name" />
   </p>
   
   <p>
@@ -37,13 +39,20 @@
   
     <p>
     <label for="idade" class="formLabels">Idade</label>
-    <input type="text" size="16" name="NameIdade" id="idade" class="FormInp" placeholder="Tenho X anos de idade" readonly />
+    <input type="text" size="16" name="NameIdade" id="idade" class="FormInp" placeholder="Selecione acima" readonly />
   </p>
 
   <p>
-    <label for="email" class="formLabels">Idade do Usuário</label>
-    <input type="email" name="NameEmail" id="email" class="FormInp" required />
+    <label for="email" class="formLabels">E-mail do Usuário</label>
+    <input type="email" name="NameEmail" id="email" class="FormInp" autocomplete="email" placeholder="ex: emai@aqui.com" required />
   </p>
+  
+  <p>
+    <label for="tel" class="formLabels">Número do Usuário</label>
+    <input type="tel" name="NameTel" id="tel" class="FormInp" autocomplete="tel-local" placeholder="ex: 85 558 9587" pattern="^8[4-7] d/{3} d/{4}$" required />
+  </p>
+  
+  </fieldset>
     
   </form>
   </main>
