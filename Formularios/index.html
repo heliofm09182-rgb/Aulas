@@ -32,7 +32,12 @@
   
   <p>
     <label for="dataAniv" class="formLabels">Data de aniversário</label>
-    <input type="date" name="NamedataAniv" id="dataAniv" class="FormInp" required />
+    <input type="date" name="NamedataAniv" id="dataAniv" class="FormInp" onchange="AtualizerIdade()" required />
+  </p>
+  
+    <p>
+    <label for="idade" class="formLabels">Idade</label>
+    <input type="text" size="16" name="NameIdade" id="idade" class="FormInp" placeholder="Tenho X anos de idade" readonly />
   </p>
 
   <p>
@@ -42,7 +47,7 @@
     
   </form>
   </main>
-  
+  <script src="script.js" type="text/javascript" charset="utf-8"></script>
 </body>
 
 </html>
